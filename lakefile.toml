@@ -5,3 +5,6 @@ defaultTargets = ["formalization_flatpak"]
 [[lean_exe]]
 name = "formalization_flatpak"
 root = "Main"
+
+[[lean_lib]]
+name = "Filesystem"
